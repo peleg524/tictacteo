@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="play tic tac teo 5"
+        android:textColor="#1BCCE4"
+        android:textSize="40dp"
+        android:layout_marginTop="100dp"/>
+
+    <Button
+        android:id="@+id/btn1"
+        android:layout_width="200sp"
+        android:layout_height="wrap_content"
+        android:text="tap tap"
+        android:textColor="#FFFFFF"
+        android:textSize="40dp"
+        android:layout_marginTop="100dp"
+        android:layout_gravity="center"
+        android:backgroundTint="#1EA2E4"></Button>
+</LinearLayout>
